@@ -49,7 +49,7 @@ const readOnlyRanges = [
 const modelUri = monaco.Uri.parse('a://b/foo.json');
 const model = monaco.editor.createModel(jsonCode, 'json', modelUri);
 
-monaco.languages.json.jsonDefaults.setDiagnosticsOptions({
+monaco.json.jsonDefaults.setDiagnosticsOptions({
   validate: true,
   schemas: [
     {
